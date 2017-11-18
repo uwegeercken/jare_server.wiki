@@ -22,3 +22,4 @@ If you output to a file or mongodb, add the required jar files to the classpath 
 
 Once running, the server will wait for connections from clients. A client is e.g. implemented in a Pentaho Data Integration (PDI) plugin, so that an ETL transformation can connect to the server running the ruleengine. The ETL process then simply sends the data to the server and it executes the rules against the data.
 
+Note that there is an example shell script available to run the server. And there is also a shell script to send messages to the server.
